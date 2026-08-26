@@ -1,0 +1,113 @@
+---
+layout: archive
+title: "CV"
+permalink: /cv/
+author_profile: true
+redirect_from:
+  - /resume
+---
+
+<!-- # Voon Hueh Goh
+
+gohvh95@gmail.com | +65-8525-3003 | [LinkedIn](https://linkedin.com/in/gohvh95) | [Personal website](https://veehgoh.github.io)
+
+--- -->
+
+## Education
+
+**Universiti Teknologi Malaysia** — Master of Philosophy (Biomedical Engineering)
+*Oct 2020 – Jan 2023*
+- Research Focus: Image/Video Processing, Computer Vision, Deep Learning, Multimodal Learning
+
+**Universiti Teknologi Malaysia** — Bachelor of Engineering (Biomedical) with Honours
+*Aug 2014 – Aug 2018*
+- GPA: 3.61
+- Courses: Computer Programming, Differential Equations, Engineering Mathematics & Statistics, Signal Processing, Image Processing, Artificial Intelligence
+
+---
+
+## Experience
+
+**Research Associate, Clinical Imaging Research Centre (CIRC), National University of Singapore**
+*Oct 2025 – Current*
+- Design and develop AI/ML algorithms for medical image analysis, including deep learning segmentation and radiomics-based classification across multiple imaging modalities.
+- Apply data analytics to process large volumes of medical imaging data, extracting quantitative imaging features and insights to support clinical research.
+- Develop and maintain end-to-end software pipelines for automated image processing, feature extraction, and reporting on GPU infrastructure.
+- Collaborate with radiologists, clinicians, and researchers to translate clinical requirements into analytical methods and refine them through feedback.
+- Document methodologies, processes, and results for reproducibility and knowledge transfer, including paper-ready methods write-ups.
+
+**Research Associate / iOS Developer, S-Lab for Advanced Intelligence (NTU)**
+*Dec 2023 – July 2025*
+- Built and maintained iOS applications using SwiftUI, UIKit, and MVVM, applying concurrency concepts to ensure responsive UI and smooth user interactions. Built features ranging from AI-driven image editing to interactive 3D previews using SceneKit.
+- Integrated backend API services to support functionalities such as AI-powered LUT generation, multimodal chatbot communication, and real-time content processing.
+- Developed and designed reusable UI components/modules (e.g., XY pad controls, sliders, carousel views) and collaborated with designers to translate Figma prototypes into user-friendly interfaces.
+- Integrated MobileCLIP, Vision, and Core Image to enable real-time image analysis, saliency detection, and on-device enhancement features, reducing backend reliance.
+- Supported the research team by applying LUT-based colour transformations to COCO dataset images as part of model preprocessing.
+
+**AI Application Engineer, Emage Innovation Sdn Bhd**
+*Apr 2023 – Oct 2023*
+- Collaborated with teams to improve AI/vision algorithm performance and integrate models into internal platforms.
+- Partnered with the AI team to improve PatchCore-based defect detection through model evaluation, threshold tuning, anomaly map visualisation, and dataset refinement.
+- Configured GPU environments and implemented algorithms using Python and shell scripting for seamless integration into user applications.
+
+**Quality Assurance Engineer, Dominant Opto Technologies Sdn Bhd**
+*Jul 2019 – Sep 2020*
+
+**Clinical Design Engineer, Materialise**
+*Aug 2018 – Jun 2019*
+
+---
+
+## Projects & Research Work
+
+**HCC VETC Classification via Multi-Phase DCE-MRI Radiomics**
+- A comprehensive VETC classification study for hepatocellular carcinoma using Gd-EOB-DTPA five-phase DCE-MRI, integrating tumour segmentation, radiomics, and predictive modelling across ten analytic modules.
+- Developed radiomics and delta-radiomics pipelines and benchmarked multiple classifiers, reporting AUC, sensitivity, and specificity with 95% confidence intervals.
+- Constructed radiomics (Rad-score) and deep learning (DL-score) signatures and combined them into a nomogram for VETC prediction.
+
+**Automated Muscle Analysis Pipeline**
+- Designed and built an end-to-end pipeline that automates fat and muscle segmentation and generates a full muscle analytics report.
+- Bootstrapped fat-compartment training labels (SAT, IMAT, IMF, bone) through a staged, semi-automated process — deriving masks from fat-fraction maps and muscle masks via intensity thresholding and morphological operations, then progressively replacing manual steps with nnU-Net predictions to train a unified multi-compartment segmentation model.
+- Added muscle-region segmentation options (e.g. thigh, whole-body) and quantified muscle and fat metrics by combining the fat and muscle masks.
+
+**Aerial Segmentation Using ResNet34-UNet**
+- [github.com/GohVh/resnet34-unet](https://github.com/GohVh/resnet34-unet)
+- Designed and trained a U-Net architecture with a ResNet34 encoder backbone for semantic segmentation of aerial drone imagery.
+- Released as an open-source repository *(21 stars, 4 forks)*.
+
+**Multimodal CNN for Sperm Motility and Concentration Prediction**
+V. H. Goh, M. A. Mansor, M. A. As'ari, L. H. Ismail. *Malaysian Journal of Fundamental and Applied Sciences.* DOI: [10.11113/mjfas.v20n2.3263](https://doi.org/10.11113/mjfas.v20n2.3263)
+
+- Formulated a multimodal deep learning method for semen-parameter prediction, combining 3DCNN and 2DCNN architectures across complementary input modalities.
+- Engineered motion-based modalities using the Gunnar Farnebäck optical-flow method and computer vision preprocessing, implemented in Python with PyTorch, TensorFlow, OpenCV, Pandas, and NumPy.
+
+**CutCha Photo** — image editing super-app
+- Led UI/UX design and built reusable components; built the text editor, cropper, and collage module with auto-framing, custom layouts, and project saving.
+
+**LumixLUT** — POC project
+- Designed a LUT generation app interfacing with backend AI via APIs, processing image and text inputs and applying server-generated LUTs for local image transformation.
+
+**MobileCLIP** — POC project
+- Extended LumixLUT by integrating a lightweight MobileCLIP model for fully on-device LUT generation.
+
+**Synvolution** — POC project
+- Developed frontend features enabling multimedia interactions, structured content/history retrieval, and enhanced user interaction with an LLM backend.
+
+**GLBViewer** — POC project
+- Contributed to a 3D visualisation app displaying digital models with real-time rendering, with customizable lighting, background environments, and camera controls.
+
+---
+
+## Skills
+
+**Languages:** Python, Swift, Objective-C, Shell/Bash
+
+**Medical Imaging & AI:** PyTorch, PyTorch Lightning, nnU-Net, PyRadiomics, SimpleITK, TotalSegmentator, scikit-learn, lifelines, TensorFlow, Torchvision, OpenCV, NumPy, Pandas, Plotly, Jupyter
+
+**App Development:** iOS SDK, SwiftUI, UIKit, MVVM, SceneKit, Vision Framework, Core Image, CoreML, Xcode
+
+**APIs & Tools:** Docker, HuggingFace, RESTful APIs, Postman, Git, Swift Package Manager
+
+**Databases:** MySQL, SQLite
+
+**Infrastructure:** Linux, Conda environments, GPU computing
