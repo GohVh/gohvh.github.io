@@ -52,6 +52,8 @@ gohvh95@gmail.com | +65-8525-3003 | [LinkedIn](https://linkedin.com/in/gohvh95) 
 
 **Quality Assurance Engineer, Dominant Opto Technologies Sdn Bhd**
 *Jul 2019 – Sep 2020*
+- Worked with QA operation group to ensure smooth running of Quality Assurance activities.
+- Handled external customer complaints which requires collaboration with Customer Quality engineer, Failure Analysis engineer and Internal QA engineers on the proper failure analysis procedures. Issued defects detected to respective IQA engineer and followed up the proposed corrective action in production.
 
 **Clinical Design Engineer, Materialise**
 *Aug 2018 – Jun 2019*
