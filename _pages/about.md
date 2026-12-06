@@ -11,7 +11,7 @@ Helleow — I'm Voon Hueh 👋
 
 I'm from Malaysia 🇲🇾, now doing medical imaging AI over at NUS's Clinical Imaging Research Centre in Singapore 🇸🇬. It started with me getting a little too curious about how machines can "see" inside the human body — and somehow that curiosity turned into a career. These days I'm knee-deep in liver cancer (DCE-MRI) and muscle analysis (MRI).
 
-The biomedical engineering thing goes way back (BEng + MPhil at UTM), and I've always leaned toward the hands-on side of research. Before this I was a frontend Swift dev at NTU's MMLab, turning research AI models into POC products people could actually use — and that stuck with me. These days I'm building up a muscle analysis pipeline here at CIRC that spits out a full muscle analytics report from start to finish.
+The biomedical engineering thing goes way back (BEng + MPhil at UTM), and I've always leaned toward the hands-on side of research. Before this I was a frontend Swift dev at NTU's MMLab, turning research AI models into POC products people could actually use — and that stuck with me. These days at CIRC I'm building end-to-end pipelines that take raw MRI and PET/MR scans all the way to analysis-ready results, and teaming up with radiologists and clinicians to turn their clinical questions into something a model can actually answer.
 
 Off the screen, you can find me zenning in the pool 🏊 — nothing resets the brain faster when it's either dead or alive. The rest of my time goes to crime novels/movies, hunting down good food in new places, and spending an embarrassing amount of time on standup comedy.
 
