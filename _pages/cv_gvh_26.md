@@ -72,15 +72,14 @@ gohvh95@gmail.com | +65-8525-3003 | [LinkedIn](https://linkedin.com/in/gohvh95) 
 - Audited the pipeline for data leakage, failed or degenerate habitat maps and statistical-reporting issues, with written exclusion criteria.
 
 **Longitudinal PET/MR Neuroimaging after Out-of-Hospital Cardiac Arrest**
-- Brain imaging for a heart–brain study on a simultaneous 3T PET/MR scanner, with multiple visits per patient (DTI, T1/T2 structural, ASL, QSM, FDG PET).
-- Diffusion MRI: DWI quality checks, phase-encoding audit of b0 series (found mislabelled reversed-PE scans on baseline visits), topup, GPU eddy, dtifit and TBSS, plus regional FA/MD/AD extraction on FreeSurfer parcellations (aseg, aparc, wmparc).
-- Structural MRI: parallel FreeSurfer recon-all (cross-sectional, T2-pial refinement and longitudinal stream) with stats compilation and QC guidance (Freeview, Talairach/eTIV).
+- Brain imaging for a heart–brain study on a simultaneous 3T PET/MR scanner, with multiple visits per patient (diffusion, structural, perfusion, susceptibility and FDG PET imaging).
+- Diffusion MRI: quality checks and an acquisition audit that found mislabelled scans on baseline visits, followed by preprocessing and regional white-matter analysis.
+- Structural MRI: cross-sectional and longitudinal brain volumetry with FreeSurfer, with results compilation and QC guidance.
 
 **Automated Muscle and Fat Analysis Pipeline**
-- End-to-end pipeline for Dixon MRI: DICOM conversion, multi-station stitching, nnU-Net fat-compartment segmentation (SAT, IMAT, IMF), TotalSegmentator vertebrae, and MuscleMap whole-body and region-specific muscle segmentation.
-- Bootstrapped fat-compartment training labels through a staged, semi-automated process, deriving masks from fat-fraction maps and muscle masks via thresholding and morphological operations, then progressively replacing manual steps with nnU-Net predictions to train a unified multi-compartment model.
-- Region volumes (thigh, leg) clipped to bone-based anatomical windows and averaged across two independent segmentations, with a fallback rule when the models disagree; produces Excel workbooks and per-subject Markdown/PDF reports.
-- Applied across cohorts (including DEXA-linked data), with model-version comparisons and thigh vs thigh+leg correlation analyses; resumable per-subject runs.
+- End-to-end pipeline for whole-body Dixon MRI that segments muscle and fat compartments with nnU-Net, TotalSegmentator and MuscleMap, and produces per-subject reports.
+- Built training labels through a semi-automated process, then trained a unified multi-compartment nnU-Net model to replace the manual steps.
+- Applied across multiple cohorts, including DEXA-linked data, with model-version comparisons.
 
 **Aerial Segmentation Using ResNet34-UNet**
 - [github.com/GohVh/resnet34-unet](https://github.com/GohVh/resnet34-unet)
