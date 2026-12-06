@@ -1,15 +1,13 @@
 ---
 layout: archive
 title: "CV"
-permalink: /cv/
+permalink: /cv-dec/
 author_profile: true
-redirect_from:
-  - /resume
 ---
 
 <!-- # Voon Hueh Goh
 
-gohvh95@gmail.com | +65-8525-3003 | [LinkedIn](https://linkedin.com/in/gohvh95) | [Personal website](https://veehgoh.github.io)
+gohvh95@gmail.com | +65-8525-3003 | [LinkedIn](https://linkedin.com/in/gohvh95) | [Personal website](https://gohvh.github.io)
 
 --- -->
 
@@ -30,11 +28,12 @@ gohvh95@gmail.com | +65-8525-3003 | [LinkedIn](https://linkedin.com/in/gohvh95) 
 
 **Research Associate, Clinical Imaging Research Centre (CIRC), National University of Singapore**
 *Oct 2025 – Current*
-- Design and develop AI/ML algorithms for medical image analysis, including deep learning segmentation and radiomics-based classification across multiple imaging modalities.
-- Apply data analytics to process large volumes of medical imaging data, extracting quantitative imaging features and insights to support clinical research.
-- Develop and maintain end-to-end software pipelines for automated image processing, feature extraction, and reporting on GPU infrastructure.
-- Collaborate with radiologists, clinicians, and researchers to translate clinical requirements into analytical methods and refine them through feedback.
-- Document methodologies, processes, and results for reproducibility and knowledge transfer, including paper-ready methods write-ups.
+- Design and develop AI/ML methods for medical image analysis across MRI and PET/MR, including deep learning segmentation (nnU-Net, MuscleMap, TotalSegmentator), radiomics and habitat radiomics, and classical ML/deep learning classifiers.
+- Build automated end-to-end pipelines that turn raw scans into analysis-ready results, enabling consistent and reproducible processing of large clinical cohorts.
+- Conduct neuroimaging analysis for a longitudinal simultaneous PET/MR brain study, covering diffusion imaging and brain volumetry across multiple patient visits.
+- Prepare and quality-check multi-centre, multi-phase DCE-MRI liver cohorts, including spatial harmonisation, deformable registration and automated liver/lesion segmentation.
+- Work with radiologists, clinicians and researchers to turn clinical questions into analysis plans, and audit data quality (protocol and acquisition errors, missing phases, failed cases).
+- Write methods sections, supplementary material, handover manuals and step-by-step guides for reproducibility and knowledge transfer.
 
 **Research Associate / iOS Developer, S-Lab for Advanced Intelligence (NTU)**
 *Dec 2023 – July 2025*
@@ -62,15 +61,26 @@ gohvh95@gmail.com | +65-8525-3003 | [LinkedIn](https://linkedin.com/in/gohvh95) 
 
 ## Projects & Research Work
 
-**HCC VETC Classification via Multi-Phase DCE-MRI Radiomics**
-- A comprehensive VETC classification study for hepatocellular carcinoma using Gd-EOB-DTPA five-phase DCE-MRI, integrating tumour segmentation, radiomics, and predictive modelling across ten analytic modules.
-- Developed radiomics and delta-radiomics pipelines and benchmarked multiple classifiers, reporting AUC, sensitivity, and specificity with 95% confidence intervals.
-- Constructed radiomics (Rad-score) and deep learning (DL-score) signatures and combined them into a nomogram for VETC prediction.
+**Multi-Phase Delta-Radiomics and Deep Learning for HCC VETC Prediction** — *manuscript in preparation*
+- VETC classification for hepatocellular carcinoma from Gd-EOB-DTPA five-phase DCE-MRI, combining tumour segmentation, intra- and peritumoral radiomics, delta-radiomics and predictive modelling.
+- Benchmarked feature-selection strategies (e.g. Extra Trees, LASSO) and multiple classifiers, reporting AUC, sensitivity and specificity with 95% confidence intervals and checking stability across random seeds.
+- Built radiomics (Rad-score) and deep learning (DL-score) signatures and combined them into a nomogram; prepared the manuscript, figures, tables and supplementary material.
 
-**Automated Muscle Analysis Pipeline**
-- Designed and built an end-to-end pipeline that automates fat and muscle segmentation and generates a full muscle analytics report.
-- Bootstrapped fat-compartment training labels (SAT, IMAT, IMF, bone) through a staged, semi-automated process — deriving masks from fat-fraction maps and muscle masks via intensity thresholding and morphological operations, then progressively replacing manual steps with nnU-Net predictions to train a unified multi-compartment segmentation model.
-- Added muscle-region segmentation options (e.g. thigh, whole-body) and quantified muscle and fat metrics by combining the fat and muscle masks.
+**Habitat Radiomics for HCC VETC and MVI Prediction**
+- Built a habitat (sub-regional) radiomics pipeline: 3 mm and 5 mm peritumoral rims clipped to the liver, SLIC superpixel partitioning of the lesion and rims on each contrast phase, and PyRadiomics features per sub-region.
+- Turned sub-regional features into patient-level intratumoral and peritumoral heterogeneity scores, then compared two feature-selection strategies and a reference method across six classical ML models and a residual MLP.
+- Audited the pipeline for data leakage, failed or degenerate habitat maps and statistical-reporting issues, with written exclusion criteria.
+
+**Longitudinal PET/MR Neuroimaging after Out-of-Hospital Cardiac Arrest**
+- Brain imaging for a heart–brain study on a simultaneous 3T PET/MR scanner, with multiple visits per patient (DTI, T1/T2 structural, ASL, QSM, FDG PET).
+- Diffusion MRI: DWI quality checks, phase-encoding audit of b0 series (found mislabelled reversed-PE scans on baseline visits), topup, GPU eddy, dtifit and TBSS, plus regional FA/MD/AD extraction on FreeSurfer parcellations (aseg, aparc, wmparc).
+- Structural MRI: parallel FreeSurfer recon-all (cross-sectional, T2-pial refinement and longitudinal stream) with stats compilation and QC guidance (Freeview, Talairach/eTIV).
+
+**Automated Muscle and Fat Analysis Pipeline**
+- End-to-end pipeline for Dixon MRI: DICOM conversion, multi-station stitching, nnU-Net fat-compartment segmentation (SAT, IMAT, IMF), TotalSegmentator vertebrae, and MuscleMap whole-body and region-specific muscle segmentation.
+- Bootstrapped fat-compartment training labels through a staged, semi-automated process, deriving masks from fat-fraction maps and muscle masks via thresholding and morphological operations, then progressively replacing manual steps with nnU-Net predictions to train a unified multi-compartment model.
+- Region volumes (thigh, leg) clipped to bone-based anatomical windows and averaged across two independent segmentations, with a fallback rule when the models disagree; produces Excel workbooks and per-subject Markdown/PDF reports.
+- Applied across cohorts (including DEXA-linked data), with model-version comparisons and thigh vs thigh+leg correlation analyses; resumable per-subject runs.
 
 **Aerial Segmentation Using ResNet34-UNet**
 - [github.com/GohVh/resnet34-unet](https://github.com/GohVh/resnet34-unet)
@@ -104,12 +114,14 @@ V. H. Goh, M. A. Mansor, M. A. As'ari, L. H. Ismail. *Malaysian Journal of Funda
 
 **Languages:** Python, Swift, Objective-C, Shell/Bash
 
-**Medical Imaging & AI:** PyTorch, PyTorch Lightning, nnU-Net, PyRadiomics, SimpleITK, TotalSegmentator, scikit-learn, lifelines, TensorFlow, Torchvision, OpenCV, NumPy, Pandas, Plotly, Jupyter
+**Medical Imaging & AI:** PyTorch, PyTorch Lightning, nnU-Net, MuscleMap, TotalSegmentator, PyRadiomics, scikit-learn, lifelines, TensorFlow, Torchvision, OpenCV, NumPy, Pandas, Plotly, Seaborn, Jupyter
+
+**Neuroimaging & Image Processing:** FSL (topup, eddy, dtifit, TBSS), FreeSurfer (recon-all, longitudinal stream), ANTsPy, SimpleITK, nibabel, pydicom, dcm2niix, BIDS, Freeview
 
 **App Development:** iOS SDK, SwiftUI, UIKit, MVVM, SceneKit, Vision Framework, Core Image, CoreML, Xcode
 
-**APIs & Tools:** Docker, HuggingFace, RESTful APIs, Postman, Git, Swift Package Manager
+**APIs & Tools:** Docker, Singularity/Neurodesk containers, HuggingFace, RESTful APIs, Postman, Git, Swift Package Manager
 
-**Databases:** MySQL, SQLite
+**Databases:** SQLite, MySQL
 
-**Infrastructure:** Linux, Conda environments, GPU computing
+**Infrastructure:** Linux, Conda environments, GPU computing, tmux, GNU Parallel
