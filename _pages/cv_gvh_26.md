@@ -1,7 +1,7 @@
 ---
 layout: archive
 title: "CV"
-permalink: /cv-dec/
+permalink: /cv/
 author_profile: true
 ---
 
